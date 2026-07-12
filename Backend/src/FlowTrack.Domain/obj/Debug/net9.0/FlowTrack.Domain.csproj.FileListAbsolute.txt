@@ -1,0 +1,12 @@
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Domain\bin\Debug\net9.0\FlowTrack.Domain.deps.json
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Domain\bin\Debug\net9.0\FlowTrack.Domain.dll
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Domain\bin\Debug\net9.0\FlowTrack.Domain.pdb
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Domain\obj\Debug\net9.0\FlowTrack.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Domain\obj\Debug\net9.0\FlowTrack.Domain.AssemblyInfoInputs.cache
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Domain\obj\Debug\net9.0\FlowTrack.Domain.AssemblyInfo.cs
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Domain\obj\Debug\net9.0\FlowTrack.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Domain\obj\Debug\net9.0\FlowTrack.Domain.sourcelink.json
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Domain\obj\Debug\net9.0\FlowTrack.Domain.dll
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Domain\obj\Debug\net9.0\refint\FlowTrack.Domain.dll
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Domain\obj\Debug\net9.0\FlowTrack.Domain.pdb
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Domain\obj\Debug\net9.0\ref\FlowTrack.Domain.dll

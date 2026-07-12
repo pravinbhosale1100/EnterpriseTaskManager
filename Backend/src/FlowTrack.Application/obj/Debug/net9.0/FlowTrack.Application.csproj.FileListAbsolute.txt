@@ -1,0 +1,16 @@
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\bin\Debug\net9.0\FlowTrack.Application.deps.json
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\bin\Debug\net9.0\FlowTrack.Application.dll
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\bin\Debug\net9.0\FlowTrack.Application.pdb
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\bin\Debug\net9.0\FlowTrack.Domain.dll
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\bin\Debug\net9.0\FlowTrack.Domain.pdb
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\obj\Debug\net9.0\FlowTrack.Application.csproj.AssemblyReference.cache
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\obj\Debug\net9.0\FlowTrack.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\obj\Debug\net9.0\FlowTrack.Application.AssemblyInfoInputs.cache
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\obj\Debug\net9.0\FlowTrack.Application.AssemblyInfo.cs
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\obj\Debug\net9.0\FlowTrack.Application.csproj.CoreCompileInputs.cache
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\obj\Debug\net9.0\FlowTrack.Application.sourcelink.json
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\obj\Debug\net9.0\FlowTrac.9922E8D1.Up2Date
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\obj\Debug\net9.0\FlowTrack.Application.dll
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\obj\Debug\net9.0\refint\FlowTrack.Application.dll
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\obj\Debug\net9.0\FlowTrack.Application.pdb
+C:\Users\Pravin Bhosale\OneDrive\Desktop\EnterpriseTaskManager\EnterpriseTaskManager\Backend\src\FlowTrack.Application\obj\Debug\net9.0\ref\FlowTrack.Application.dll

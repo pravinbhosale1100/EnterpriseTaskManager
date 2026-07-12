@@ -1,2 +1,8 @@
 <Solution>
+  <Project Path="src/FlowTrack.API/FlowTrack.API.csproj" />
+  <Project Path="src/FlowTrack.Application/FlowTrack.Application.csproj" />
+  <Project Path="src/FlowTrack.Domain/FlowTrack.Domain.csproj" />
+  <Project Path="src/FlowTrack.Infrastructure/FlowTrack.Infrastructure.csproj" />
+  <Project Path="tests/FlowTrack.IntegrationTests/FlowTrack.IntegrationTests.csproj" />
+  <Project Path="tests/FlowTrack.UnitTests/FlowTrack.UnitTests.csproj" />
 </Solution>
