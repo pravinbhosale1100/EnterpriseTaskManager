@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FlowTrack.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e2cfbf6281850d6088172f4f7f7ec366905b8027")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6e8b95baeaea32e408a435b38ad8b479da4f5ef")]
 [assembly: System.Reflection.AssemblyProductAttribute("FlowTrack.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FlowTrack.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
